@@ -1,0 +1,204 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: azure;
+}
+
+.logo {
+    border: 2px;
+    border-color: darkblue;
+}
+
+.nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: gray;
+    display: flex;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    padding: 2rem;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: whitesmoke;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+.card p {
+    flex-grow: 1;
+}
+.card button {
+    margin-top: auto;
+    padding: 0.5rem 1rem;
+    background-color: blue;
+    color: whitesmoke;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.card img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.page-layout {
+    display: grid;
+    grid-template-areas: 
+        "header header"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1px auto;
+    gap: 40px;
+    min-height: 100vh;
+}
+.header-area {
+    grid-area: header;
+    background: lightskyblue;
+    padding: 1rem;
+}
+.sidebar-area {
+    grid-area: sidebar;
+    background: lightgreen;
+    padding: 1rem;
+}
+.main-area {
+    grid-area: main;
+    background: lightcoral;
+    padding: 1rem;
+}
+.footer-area {
+    grid-area: footer;
+    background: lightsteelblue;
+    padding: 1rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px 1fr));
+    grid-auto-rows: 200px;
+    gap: 15px;
+    padding: 2rem;
+}
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+.gallery-grid img:hover{
+    transform: scale(1.05);
+}
+
+.portfolio-div {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2rem;
+}
+.portfolio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: darkblue;
+    color: white;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 2rem;
+}
+.portfolio-header .nav {
+    display: flex;
+    gap: 1.5rem;
+}
+.portfolio-header .nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+.portfolio-header .nav a:hover {
+    background-color: darkblue;
+}
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    min-height: 400px;
+    margin-bottom: 2rem;
+}
+.sidebar {
+    background-color: lightcyan;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+.sidebar h3 {
+    margin-bottom: 1rem;
+    color: darkblue;
+}
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+.project-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid lightsteelblue;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background-color: white;
+}
+.project-card h3 {
+    margin-bottom: 0.5rem;
+    color: darkblue;
+}
+.project-card p {
+    flex-grow: 1;
+    margin-bottom: 1rem;
+    color: darkgray;
+}
+.project-card button {
+    margin-top: auto;
+    padding: 0.5rem 1rem;
+    background-color: lightskyblue;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.3s;
+}
+.project-card button:hover {
+    background-color: lightsteelblue;
+}
+.portfolio-footer {
+    background-color: darkgrey;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 0 0 8px 8px;
+}
